@@ -1,6 +1,4 @@
-# React Homework — Module 6: Redux Fundamentals
-
-GoIT Neoversity • Topic 12: Redux Fundamentals
+# Тема 12. Основи Redux. Домашня робота
 
 **Phonebook — Redux** is a refactor of the
 [Module 3 Phonebook](https://github.com/fedorstoiets/goit-neo-react-hw-module3).
@@ -12,7 +10,6 @@ state into Redux Toolkit.
 
 - [GitHub repository](https://github.com/fedorstoiets/goit-neo-react-hw-module6)
 - [Live application on Vercel](https://goit-neo-react-hw-module6-hazel-eight.vercel.app/)
-- [Download the latest repository ZIP](https://github.com/fedorstoiets/goit-neo-react-hw-module6/archive/refs/heads/main.zip)
 
 ## Implemented functionality
 
